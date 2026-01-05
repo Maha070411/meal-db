@@ -1,0 +1,124 @@
+/* ===== Global ===== */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #fff7f1;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 35px;
+    background: #ff7f50;
+    color: white;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 600;
+}
+.logo span { color: #222; }
+
+.search-bar {
+    display: flex;
+    gap: 10px;
+}
+
+.search-bar input {
+    padding: 10px 15px;
+    width: 260px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.search-bar button {
+    padding: 10px 18px;
+    background: #222;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.search-bar button:hover { background: #000; }
+
+/* ===== Dashboard ===== */
+.title {
+    text-align: center;
+    font-size: 32px;
+    margin: 20px 0;
+}
+
+.meal-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 22px;
+    padding: 20px;
+}
+
+/* Meal Card */
+.meal-card {
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    overflow: hidden;
+    cursor: pointer;
+    animation: fadeInUp 0.7s ease;
+    transition: transform 0.3s;
+}
+.meal-card:hover {
+    transform: translateY(-6px);
+}
+
+.meal-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.meal-card h3 {
+    padding: 12px;
+    font-size: 20px;
+    text-align: center;
+}
+
+/* ===== Meal Details Page ===== */
+.meal-details {
+    padding: 30px 40px;
+}
+
+.hidden {
+    display: none;
+}
+
+.meal-details img {
+    width: 380px;
+    border-radius: 15px;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.back-btn {
+    background: #ff7f50;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(25px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@media(max-width: 600px) {
+    .meal-details img {
+        width: 100%;
+    }
+}
